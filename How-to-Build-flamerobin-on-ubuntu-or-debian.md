@@ -1,6 +1,6 @@
 get the flamerobin dependencies
 
-<code bash>sudo apt-get build-dep flamerobin</code>
+`sudo apt-get build-dep flamerobin`
 
 recent versions needs wxwidgets 3.2 (bellow example with ubuntu jammy)
 https://docs.codelite.org/wxWidgets/repo320/
