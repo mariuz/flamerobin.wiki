@@ -19,7 +19,8 @@ git clone https://github.com/mariuz/flamerobin.git
 `
 
 
-`cd flamerobin
+`
+cd flamerobin
 
 mkdir build
 cd build
@@ -32,8 +33,8 @@ start it with
 
 
 
-
 `
+
 /usr/local/bin/flamerobin  &
 
 `
