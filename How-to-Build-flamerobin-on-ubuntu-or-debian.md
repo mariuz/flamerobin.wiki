@@ -7,8 +7,11 @@ https://docs.codelite.org/wxWidgets/repo320/
 
 `
 sudo apt-key adv --fetch-keys http://repos.codelite.org/CodeLite.asc
+
 sudo apt-add-repository 'deb http://repos.codelite.org/wx3.2/ubuntu/ jammy universe'
+
 sudo apt-get update
+
 sudo apt-get install build-essential git cmake firebird-dev libnotify-dev libwxgtk3.2unofficial-dev -y
 `
 
