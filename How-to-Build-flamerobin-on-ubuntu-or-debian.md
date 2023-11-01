@@ -2,8 +2,8 @@ get the flamerobin dependencies
 
 `sudo apt-get build-dep flamerobin`
 
-recent versions needs wxwidgets 3.2 (bellow example with ubuntu jammy)
-https://docs.codelite.org/wxWidgets/repo320/
+recent versions needs wxwidgets 3.2.x (bellow example with ubuntu jammy)
+https://docs.codelite.org/wxWidgets/repo32/
 
 `sudo apt-key adv --fetch-keys http://repos.codelite.org/CodeLite.asc`
 
